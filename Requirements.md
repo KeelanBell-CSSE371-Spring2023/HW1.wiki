@@ -1,6 +1,6 @@
 ## Email from Client
 
-[client1.csse371@gmail.com]
+From: client1.csse371@gmail.com
 
 Hi!
 
@@ -45,15 +45,15 @@ My email address was provided to your professor. They said it would be available
 
 ## Initial Questions - 3/6/2023
 1. "...upload resumes and work samples..."
-  * Given the system input is a CSV file, how does the client want this accomplished?
+Given the system input is a CSV file, how does the client want this accomplished?
 2. "[samples] are rated by SMES..."
-  * Is their rating system done within the software, or independent of it?
-  * How do the SWEs gain access to uploaded resumes and work samples?
+Is their rating system done within the software, or independent of it?
+How do the SWEs gain access to uploaded resumes and work samples?
 3. "...[information about intern reqs." is gathered..."
-  * Proof-of-concept shows that companies upload a CSV containing various information, including what they want as minimum requirements for their viable interns. Will they always upload this information this way? How is it updateable and what is the process for when companies have different requirements of different majors, etc.?
+Proof-of-concept shows that companies upload a CSV containing various information, including what they want as minimum requirements for their viable interns. Will they always upload this information this way? How is it updateable and what is the process for when companies have different requirements of different majors, etc.?
 4. "...are matched and assigned interview times.."
-  * How should this be done via the frontend proof-of-concept? Would you prefer that an email is sent after assignment, or some other form that is most accessible for the client?
+How should this be done via the frontend proof-of-concept? Would you prefer that an email is sent after assignment, or some other form that is most accessible for the client?
 5. "The hiring process proceeds are normal from there."
-  * To confirm, does this mean that following a match between an interviewer and interviewee, we are no longer involved in the process? In other words, are our responsibilities as far as software go complete once we ensure the matches between the companies and students fulfill the given system requirements in the previous email?
+To confirm, does this mean that following a match between an interviewer and interviewee, we are no longer involved in the process? In other words, are our responsibilities as far as software go complete once we ensure the matches between the companies and students fulfill the given system requirements in the previous email?
 6. "...[companies] may restrict based on class standing..."
-  * How should this be accomplished? 
+How should this be accomplished? 
