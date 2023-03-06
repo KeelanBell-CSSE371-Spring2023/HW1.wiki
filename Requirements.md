@@ -69,3 +69,12 @@ To confirm, does this mean that following a match between an interviewer and int
 6. "...[companies] may restrict based on class standing..."
 
 How should this be accomplished? 
+
+7. "Each company should be assigned enough interviewees to fill their interviewing schedule."
+
+How will the software understand the interviewing schedule of each of the different companies? The CSV does not contain this information. Should it be enterable via the proof-of-concept frontend?
+
+8. Linked List storage.
+
+Company information is stored in a Linked List. Would the client prefer that student and SWE information be stored this way as well?
+
