@@ -26,9 +26,9 @@ interview.
 Here's a bit more detail on what we’d like the proof-of-concept version to do:
 * Output of the system is a mapping of companies to the students they are recommended to interview with.
 * The application will take in the following files:
-* * Student CSV, containing name, major, and year of each student.
-* * Company CSV, containing name, majors for interviewees, and minimum requirements for students for each category.
-* * SME CSV, containing the student name and rankings for each category.
+  * Student CSV, containing name, major, and year of each student.
+  * Company CSV, containing name, majors for interviewees, and minimum requirements for students for each category.
+  * SME CSV, containing the student name and rankings for each category.
 * Companies may choose to restrict possible interviewees by their standing at Rose (FR, SO, JR, SR) and the student's major.
 * All students must be assigned at least one interview.
 * Each company should be assigned enough interviewees to fill their inteviewing schedule.
