@@ -1,5 +1,7 @@
 ## Email from Client
 
+[client1.csse371@gmail.com]
+
 Hi!
 
 My name is Addison Turner, and I’m working for a startup that’s trying to disrupt the Career Fair model currently used by many academic institutions. From a previous role, I knew some members of the Rose-Hulman Career Services office, and they suggested I reach out to you as we test out some ideas for new
@@ -31,7 +33,7 @@ Here's a bit more detail on what we’d like the proof-of-concept version to do:
   * SME CSV, containing the student name and rankings for each category.
 * Companies may choose to restrict possible interviewees by their standing at Rose (FR, SO, JR, SR) and the student's major.
 * All students must be assigned at least one interview.
-* Each company should be assigned enough interviewees to fill their inteviewing schedule.
+* Each company should be assigned enough interviewees to fill their interviewing schedule.
 * All companies must be assigned at least five students.
 * The company information should be stored internally in a Linked List for fast search.
 * The system should be built in Java and run from the command line.
@@ -40,3 +42,18 @@ Here's a bit more detail on what we’d like the proof-of-concept version to do:
 We’re really excited to get this proof of concept up and running as we continue work on other parts of the process.
 My email address was provided to your professor. They said it would be available to you on your Noodle? Moodle? page. Something like that. If there any questions, please let me know!
 -Addison Turner
+
+## Initial Questions - 3/6/2023
+1. "...upload resumes and work samples..."
+  * Given the system input is a CSV file, how does the client want this accomplished?
+2. "[samples] are rated by SMES..."
+  * Is their rating system done within the software, or independent of it?
+  * How do the SWEs gain access to uploaded resumes and work samples?
+3. "...[information about intern reqs." is gathered..."
+  * Proof-of-concept shows that companies upload a CSV containing various information, including what they want as minimum requirements for their viable interns. Will they always upload this information this way? How is it updateable and what is the process for when companies have different requirements of different majors, etc.?
+4. "...are matched and assigned interview times.."
+  * How should this be done via the frontend proof-of-concept? Would you prefer that an email is sent after assignment, or some other form that is most accessible for the client?
+5. "The hiring process proceeds are normal from there."
+  * To confirm, does this mean that following a match between an interviewer and interviewee, we are no longer involved in the process? In other words, are our responsibilities as far as software go complete once we ensure the matches between the companies and students fulfill the given system requirements in the previous email?
+6. "...[companies] may restrict based on class standing..."
+  * How should this be accomplished? 
