@@ -80,19 +80,19 @@ Company information is stored in a Linked List. Would the client prefer that stu
 
 ## Answers from Client - 3/7/2023
 
-1. This is out of scope for this part of the problem. We are focused on the matching portion of the process.
+**1. This is out of scope for this part of the problem. We are focused on the matching portion of the process.**
 
-2. This is also out of scope.
+**2. This is also out of scope.**
 
-3. Uploading/updating data is out of scope. Create the proof of concept using the sample data under the assumption the data already exists.
+**3. Uploading/updating data is out of scope. Create the proof of concept using the sample data under the assumption the data already exists.**
 
-4. Assigning interview times is out of scope.
+**4. Assigning interview times is out of scope.**
 
-5. The post-match portion of the process is out of scope.
+**5. The post-match portion of the process is out of scope.**
 
-6. Company data will have preferred standing in each position. I have attached data with this information.
+**6. Company data will have preferred standing in each position. I have attached data with this information.**
 
-7. Instead of working from scheduling info, assign a maximum of 10 students to each company.
+**7. Instead of working from scheduling info, assign a maximum of 10 students to each company.**
 
-8. This is not necessary, but feel free to do so.
+**8. This is not necessary, but feel free to do so.**
 
