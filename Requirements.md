@@ -78,7 +78,7 @@ How will the software understand the interviewing schedule of each of the differ
 
 Company information is stored in a Linked List. Would the client prefer that student and SWE information be stored this way as well?
 
-##Answers from Client - 3/7/2023
+## Answers from Client - 3/7/2023
 
 1. This is out of scope for this part of the problem. We are focused on the matching portion of the process.
 
