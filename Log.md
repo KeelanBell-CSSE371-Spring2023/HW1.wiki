@@ -10,6 +10,8 @@ Decided implementing a three-layer architecture would be easier if this software
 
 I realized that my implementation with the original three layers (data, domain, presentation) was fine, but presentation was having to communicate with data. This is obviously not okay, so I did some research into another layer called the "service" layer that handles that communication so that the presentation layer doesn't have to do it.
 
+Adding my justifications and thought process here so that I have an easier time finding where I misunderstood in the future.
+
 * **_Presentation Layer_**
   * The presentation layer contains the classes that interact with the user and present information to the user.
   * Matchmaker: This class is part of the presentation layer, as it handles the interaction between the user and the system. It takes input from the user and presents output to the user.
