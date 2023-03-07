@@ -26,7 +26,10 @@ I realized that my implementation with the original three layers (data, domain, 
   * RatingsInfo: This class is part of the domain layer, as it defines the **RatingsInfo** object and its properties and methods.
 
 * **_Data Layer_**
+  * The data layer contains the classes that provide functionality for reading and writing data to and from the system.
   * _CSVReader_: This interface is part of the data access layer, as it defines the contract for reading data from a CSV file.
   * CompanyCSVReader: This class is part of the data access layer, as it implements the _CSVReader_ interface and provides functionality for reading **CompanyInfo** objects from a CSV file.
   * StudentCSVReader: This class is part of the data access layer, as it implements the _CSVReader_ interface and provides functionality for reading **StudentInfo** objects from a CSV file.
   * RatingsCSVReader: This class is part of the data access layer, as it implements the _CSVReader_ interface and provides functionality for reading **RatingsInfo** objects from a CSV file.
+
+We will find out later if this work is all for nothing or what lol. 
