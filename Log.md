@@ -35,3 +35,31 @@ Adding my justifications and thought process here so that I have an easier time 
   * RatingsCSVReader: This class is part of the data access layer, as it implements the _CSVReader_ interface and provides functionality for reading **RatingsInfo** objects from a CSV file.
 
 We will find out later if this work is all for nothing or what lol. 
+
+### March 9th, 2023
+* Continued working on the code. Made progress with implementing the service layer and learning more about the role that it plays.
+
+### March 10th, 2023
+* Separating all of the files early has PROVEN USEFUL. When editing things according to specifications or adding functionality little by little (just for my sake as a developer), it has really made my life easier to separate the things how I did. 
+
+At the point of turning in for initial review, I have functionality to match the students based on year and major. I have not added categorical analysis and sorting yet, but I plan to. Right now, the console printout should look something like this.
+
+Company: Nicolas-Hills
+  Student: Seline Reach (CS, FR)
+  Student: Anet Bellward (CS, FR)
+  Student: Olly Dunwoody (CS, FR)
+  Student: Brocky Antushev (CS, FR)
+  Student: Kerrie Renad (CS, FR)
+  Interviewing 5 students for Nicolas-Hills...
+Company: Gusikowski, Waelchi and Bashirian
+  No students available for this year, looking for other years...
+  Student: Caprice Gilbride (SE, FR)
+  Student: Sisile Seakin (SE, FR)
+  Student: Joan Placidi (SE, FR)
+  Student: Jolyn Kanzler (SE, FR)
+  Student: Carolynn Buggs (SE, FR)
+  Interviewing 5 students for Gusikowski, Waelchi and Bashirian...
+
+etc.
+
+As of right now, the name of the csv file is hardcoded (yes, I know), into the service classes. I am currently figuring out the best and most efficient way of removing that, as well as dealing with non-CSV files.
