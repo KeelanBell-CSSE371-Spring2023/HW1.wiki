@@ -44,22 +44,8 @@ We will find out later if this work is all for nothing or what lol.
 
 At the point of turning in for initial review, I have functionality to match the students based on year and major. I have not added categorical analysis and sorting yet, but I plan to. Right now, the console printout should look something like this.
 
-Company: Nicolas-Hills
-  Student: Seline Reach (CS, FR)
-  Student: Anet Bellward (CS, FR)
-  Student: Olly Dunwoody (CS, FR)
-  Student: Brocky Antushev (CS, FR)
-  Student: Kerrie Renad (CS, FR)
-  Interviewing 5 students for Nicolas-Hills...
-Company: Gusikowski, Waelchi and Bashirian
-  No students available for this year, looking for other years...
-  Student: Caprice Gilbride (SE, FR)
-  Student: Sisile Seakin (SE, FR)
-  Student: Joan Placidi (SE, FR)
-  Student: Jolyn Kanzler (SE, FR)
-  Student: Carolynn Buggs (SE, FR)
-  Interviewing 5 students for Gusikowski, Waelchi and Bashirian...
+![image](https://user-images.githubusercontent.com/75048971/224454378-36665257-fb03-4b74-9d8a-6ad3fa14b964.png)
 
-etc.
+As you can tell, it's mostly operational, but it hasn't handled the situation to face when not finding the correct majors. I will make a note to ask the client how they intend on handling such a thing when it occurs before the final submission.
 
 As of right now, the name of the csv file is hardcoded (yes, I know), into the service classes. I am currently figuring out the best and most efficient way of removing that, as well as dealing with non-CSV files.
