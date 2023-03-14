@@ -32,28 +32,30 @@ needed? Could we do better if we relaxed the problem?
 
 (-) There are more problem(s) of importance to the client remaining to be addressed.
 
-Question 1:(+) Answers the question posed and reflects expected learning for the course.
+## HW1-Questions.md Feedback
 
-Question 2:(-) Response does not reflect expected learning for the course.
+Question 1: (+) Answers the question posed and reflects expected learning for the course.
+
+Question 2: (-) Response does not reflect expected learning for the course.
 
 TA Comments: The Java stipulation is a Requirement and not a Feature. You must pick one or the other.
 
-Question 3:(+) Answers the question posed and reflects expected learning for the course.
+Question 3: (+) Answers the question posed and reflects expected learning for the course.
 
-Question 4:(-) Response does not reflect expected learning for the course.
+Question 4: (-) Response does not reflect expected learning for the course.
 
 TA Comments: Knowing what you know now: what steps did you skip?
 
-Question 5:(-) Has not been answered.
+Question 5: (-) Has not been answered.
 
-Question 6:(-) Response does not reflect expected learning for the course.
+Question 6: (-) Response does not reflect expected learning for the course.
 
 TA Comments: Revisit this response in light of the many details you missed.
 
-Question 7:(-) Response does not reflect expected learning for the course.
+Question 7: (-) Response does not reflect expected learning for the course.
 
 TA Comments: You intermingled your Requirements with the Features even though you knew they were in different categories.
 
-Question 8:(+) Answers the question posed and reflects expected learning for the course.
+Question 8: (+) Answers the question posed and reflects expected learning for the course.
 
 (-) Implementation did not meet client needs.
