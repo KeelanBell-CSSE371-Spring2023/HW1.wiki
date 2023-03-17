@@ -42,10 +42,13 @@ We will find out later if this work is all for nothing or what lol.
 ### March 10th, 2023
 * Separating all of the files early has PROVEN USEFUL. When editing things according to specifications or adding functionality little by little (just for my sake as a developer), it has really made my life easier to separate the things how I did. 
 
-At the point of turning in for initial review, I have functionality to match the students based on year and major. I have not added categorical analysis and sorting yet, but I plan to. Right now, the console printout should look something like this.
+At the point of turning in for initial review, I have the functionality to match the students based on year and major. I have not added categorical analysis and sorting yet, but I plan to. Right now, the console printout should look something like this.
 
 ![image](https://user-images.githubusercontent.com/75048971/224454378-36665257-fb03-4b74-9d8a-6ad3fa14b964.png)
 
 As you can tell, it's mostly operational, but it hasn't handled the situation to face when not finding the correct majors. I will make a note to ask the client how they intend on handling such a thing when it occurs before the final submission.
 
 As of right now, the name of the csv file is hardcoded (yes, I know), into the service classes. I am currently figuring out the best and most efficient way of removing that, as well as dealing with non-CSV files.
+
+### March 13-17th, 2023
+Finally got the implementation working, and sent a few emails to communicate with the client. It was here-and-there work that I didn't think to log, but I will make sure to do it for future projects.
